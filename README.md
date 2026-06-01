@@ -162,6 +162,7 @@ necesidad de instalar nada localmente.
 > **Nota.** Para reproducir el montaje de forma local en Wokwi, basta con cargar
 > el contenido de [`firmware/main.cpp`](firmware/main.cpp) en el editor y el contenido
 > de [`hardware/diagram.json`](hardware/diagram.json) en la pestaña *diagram.json*.
+> Los otros ficheros pcf8574*.* se deben añadir al proyecto Wokwi.
 
 ---
 
